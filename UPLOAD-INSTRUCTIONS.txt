@@ -1,0 +1,1 @@
+Extract the ZIP. Upload the artwork folder to the root of ROLRichman/rolyfe-digital-vault on main. Keep the folder names unchanged. The vault dashboard will discover the artwork. Original PNGs, no resampling. Public artwork only; never upload sensitive files.
