@@ -1,0 +1,98 @@
+[
+  {
+    "path": "artwork/ace/01-cyber-tokyo-command-lounge.png",
+    "title": "Cyber Tokyo Command Lounge",
+    "category": "ace",
+    "width": 1672,
+    "height": 941,
+    "sha256": "2d2b4cf4aec02eda021e40ce457b38182c4b62270b7c0545a97c746ac482f0ca"
+  },
+  {
+    "path": "artwork/ace/02-metropolitan-empire.png",
+    "title": "Metropolitan Empire",
+    "category": "ace",
+    "width": 1672,
+    "height": 941,
+    "sha256": "213131b8baf38391bed3c6a34bf9490e048cbf8a6f94f5b989951de439f01d5e"
+  },
+  {
+    "path": "artwork/ace/03-survival-laboratory.png",
+    "title": "Survival Laboratory",
+    "category": "ace",
+    "width": 1672,
+    "height": 941,
+    "sha256": "68ade4abc7be361cb79ad53aaf66101785dac1f2b3a0faaf27199407621ffc11"
+  },
+  {
+    "path": "artwork/ace/04-lost-temple.png",
+    "title": "Lost Temple",
+    "category": "ace",
+    "width": 1672,
+    "height": 941,
+    "sha256": "07aa731c29695c378e9ca03cc094e648687cd6b5c62500aa1107c2ec43e8a19d"
+  },
+  {
+    "path": "artwork/ace/05-dragon-warrior.png",
+    "title": "Dragon Warrior",
+    "category": "ace",
+    "width": 1672,
+    "height": 941,
+    "sha256": "27157801dc77f9bc94c5112f560376c325880d3406d5227d48ab795716698e20"
+  },
+  {
+    "path": "artwork/ace/06-assassin-worlds.png",
+    "title": "Assassin Worlds",
+    "category": "ace",
+    "width": 1672,
+    "height": 941,
+    "sha256": "d7a3752b2ccf729feb805317416f5a4953d05c824b8ad0ad375748bde9817752"
+  },
+  {
+    "path": "artwork/ace/07-galactic-anime-warrior.png",
+    "title": "Galactic Anime Warrior",
+    "category": "ace",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "aceb2eaca4547a7820c8c7baaf50241b372f6658b4472248852ddb37ea7a8f31"
+  },
+  {
+    "path": "artwork/ace/08-survival-horror.png",
+    "title": "Survival Horror",
+    "category": "ace",
+    "width": 1672,
+    "height": 941,
+    "sha256": "ca2f680633a31e8cf29ff0bd77d555bfcc18176b0f81501549c3f40c944f7007"
+  },
+  {
+    "path": "artwork/ace/09-assassin-kingdom.png",
+    "title": "Assassin Kingdom",
+    "category": "ace",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a0682ea630a9201831ddbe797ce60586156ad48350d31d813ff5ba5d380a8592"
+  },
+  {
+    "path": "artwork/branding/01-creative-vault.png",
+    "title": "Creative Vault",
+    "category": "branding",
+    "width": 1672,
+    "height": 941,
+    "sha256": "f5ff9356a19b9cb2ad31314859a18e5c22d9cbcbc32896f8e1bdaa33dae73413"
+  },
+  {
+    "path": "artwork/branding/02-creative-archive.png",
+    "title": "Creative Archive",
+    "category": "branding",
+    "width": 1672,
+    "height": 941,
+    "sha256": "9355a638ade9ed37ba050d7a569842177dd1e7d6e3b60d005f0bee95a3ef6c59"
+  },
+  {
+    "path": "artwork/ace/10-ace-universe-poster.png",
+    "title": "Ace Universe Poster",
+    "category": "ace",
+    "width": 1217,
+    "height": 1293,
+    "sha256": "f9ce488724f60ce208e7797cab9bee90cea8e981519f91e3b0db8acb12cba754"
+  }
+]
